@@ -1,0 +1,32 @@
+2025-09-28 16:17:35,878 - INFO - ARIMA Modeling Pipeline Started
+2025-09-28 16:17:35,878 - INFO - Loading data from /mnt/data/processed_stock_data.csv
+2025-09-28 16:17:35,879 - INFO - Primary path not found, trying /workspace/data/processed/master_df_phase1.csv
+2025-09-28 16:17:35,930 - INFO - Data loaded: 221 tickers, 9503 observations
+2025-09-28 16:17:35,952 - INFO - Selected 6 tickers: ['S&P500', 'WULF', 'MARA', 'RIOT', 'GOOGL', 'HOOD']
+2025-09-28 16:17:35,952 - INFO - Processing S&P500...
+2025-09-28 16:17:35,965 - INFO - S&P500: Filled 1 small gaps
+2025-09-28 16:17:37,220 - INFO - S&P500: Applied differencing (d=1)
+2025-09-28 16:17:43,143 - INFO - S&P500: Complete. RMSE: 28.5525
+2025-09-28 16:17:43,144 - INFO - Processing WULF...
+2025-09-28 16:17:43,150 - INFO - WULF: Filled 1 small gaps
+2025-09-28 16:17:44,100 - INFO - WULF: Applied differencing (d=1)
+2025-09-28 16:17:49,350 - INFO - WULF: Complete. RMSE: 0.3087
+2025-09-28 16:17:49,351 - INFO - Processing MARA...
+2025-09-28 16:17:49,359 - INFO - MARA: Filled 1 small gaps
+2025-09-28 16:17:50,095 - INFO - MARA: Applied differencing (d=1)
+2025-09-28 16:17:54,339 - INFO - MARA: Complete. RMSE: 0.6614
+2025-09-28 16:17:54,340 - INFO - Processing RIOT...
+2025-09-28 16:17:54,347 - INFO - RIOT: Filled 1 small gaps
+2025-09-28 16:17:55,022 - INFO - RIOT: Applied differencing (d=1)
+2025-09-28 16:17:59,808 - INFO - RIOT: Complete. RMSE: 0.5847
+2025-09-28 16:17:59,813 - INFO - Processing GOOGL...
+2025-09-28 16:17:59,821 - INFO - GOOGL: Filled 1 small gaps
+2025-09-28 16:18:00,655 - INFO - GOOGL: Applied differencing (d=1)
+2025-09-28 16:18:04,977 - INFO - GOOGL: Complete. RMSE: 3.7198
+2025-09-28 16:18:04,977 - INFO - Processing HOOD...
+2025-09-28 16:18:04,983 - INFO - HOOD: Filled 1 small gaps
+2025-09-28 16:18:05,664 - INFO - HOOD: Applied differencing (d=1)
+2025-09-28 16:18:11,026 - INFO - HOOD: Complete. RMSE: 1.8668
+2025-09-28 16:18:11,038 - INFO - Results saved successfully
+2025-09-28 16:18:11,039 - INFO - Markdown snippets generated
+2025-09-28 16:18:11,039 - INFO - Pipeline completed successfully

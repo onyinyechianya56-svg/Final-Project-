@@ -1,0 +1,8 @@
+metric,value
+total_records,9503
+unique_stocks,221
+unique_sectors,12
+date_range_start,2025-07-24
+date_range_end,2025-09-23
+total_calendar_days,61
+stocks_insufficient_data,0

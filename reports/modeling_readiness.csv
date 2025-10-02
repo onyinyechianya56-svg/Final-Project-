@@ -1,0 +1,222 @@
+stock,sector,enough_data,stationary,recommended_transformation,suggested_lags,features_to_engineer,notes
+ABVX,healthcare,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+ACDC,energy,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+ADMA,healthcare,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns
+AEHR,technology,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+AEP,utilities,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+AGNC,real-estate,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+ALAR,technology,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+ALM,basic-materials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+ALNY,healthcare,True,False,log,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+ANDE,consumer-defensive,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+APA,energy,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+APP,communication-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns
+ASO,consumer-cyclical,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+ASTS,technology,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+ATAT,consumer-cyclical,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+ATLC,financial-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+ATLX,basic-materials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+ATRO,industrials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High kurtosis
+AVPT,technology,True,True,none,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+AXON,industrials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+BATRK,communication-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+BCPC,basic-materials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+BELFB,technology,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+BKNG,consumer-cyclical,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+BKR,energy,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+BPOP,financial-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+BRY,energy,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+BSVN,financial-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+CALM,consumer-defensive,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+CAR,industrials,True,False,log,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+CASY,consumer-cyclical,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness
+CCB,financial-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+CCEP,consumer-defensive,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+CDZI,utilities,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+CECO,industrials,True,False,log,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+CEG,utilities,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+CELC,healthcare,True,False,log,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+CELH,consumer-defensive,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+CENX,basic-materials,True,False,difference,"1,2,3,5","lag1, lag2, rolling_mean7, rolling_std21, momentum7, lag3, lag5",Non-normal returns; High skewness
+CHEF,consumer-defensive,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High kurtosis
+CHKP,technology,True,True,none,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+CHRD,energy,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+CIGI,real-estate,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+CLMT,basic-materials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns
+CLNE,energy,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns
+COCO,consumer-defensive,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns
+COOP,financial-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness
+COST,consumer-defensive,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+CPRX,healthcare,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+CSGP,real-estate,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+CVCO,consumer-cyclical,True,False,difference,"1,2,3,5","lag1, lag2, rolling_mean7, rolling_std21, momentum7, lag3, lag5",Non-normal returns
+CVLT,technology,True,True,none,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+CWCO,utilities,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+DFDV,technology,True,True,none,"1,2,3,5","lag1, lag2, rolling_mean7, rolling_std21, momentum7, lag3, lag5",Non-normal returns
+DGXX,utilities,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+DHC,real-estate,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+DOX,technology,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High kurtosis
+DRS,industrials,True,True,none,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+DTI,energy,True,True,none,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+ENLT,utilities,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+ENSG,healthcare,True,False,log,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+EQIX,real-estate,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+ESEA,industrials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness
+EU,energy,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High kurtosis
+EVRG,utilities,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+EXC,utilities,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+EXE,energy,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+EXLS,technology,True,True,none,"1,2,3,5","lag1, lag2, rolling_mean7, rolling_std21, momentum7, lag3, lag5",Ready for modeling
+FANG,energy,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+FLNC,utilities,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+FOXA,communication-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+FSV,real-estate,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+FTAI,industrials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+FTLF,consumer-defensive,True,False,log,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+FUTU,financial-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+FWONA,communication-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+FWONK,communication-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+GLNG,energy,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns
+GLPI,real-estate,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+GOOG,communication-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+GOOGL,communication-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+GRAL,healthcare,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+GSAT,communication-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High kurtosis
+GTX,consumer-cyclical,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+GWRS,utilities,True,True,none,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+HDSN,basic-materials,True,False,log,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+HNRG,energy,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+HOOD,financial-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+HROW,healthcare,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns
+HST,real-estate,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness
+HUT,financial-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+HWKN,basic-materials,True,True,none,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+IBKR,financial-services,True,False,log,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+INSE,consumer-cyclical,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+INTR,financial-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+IPAR,consumer-defensive,True,False,difference,"1,2,3,5","lag1, lag2, rolling_mean7, rolling_std21, momentum7, lag3, lag5",Non-normal returns
+IPX,basic-materials,True,False,difference,"1,2,3,5","lag1, lag2, rolling_mean7, rolling_std21, momentum7, lag3, lag5",Ready for modeling
+KLAC,technology,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+KRUS,consumer-cyclical,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+KTOS,industrials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+LAMR,real-estate,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+LAUR,consumer-defensive,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+LGND,healthcare,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+LIN,basic-materials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+LINC,consumer-defensive,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+LMB,industrials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+LNT,utilities,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+LNW,consumer-cyclical,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+LOPE,consumer-defensive,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+LPTH,technology,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns
+LQDA,healthcare,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness
+MAMA,consumer-defensive,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+MARA,financial-services,True,False,difference,"1,2,3,5","lag1, lag2, rolling_mean7, rolling_std21, momentum7, lag3, lag5",Ready for modeling
+MCRI,consumer-cyclical,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+META,communication-services,True,True,none,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+METC,basic-materials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+MGEE,utilities,True,True,none,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+MGNI,communication-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+MMYT,consumer-cyclical,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+MNST,consumer-defensive,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High kurtosis
+MSEX,utilities,True,False,log,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+MSTR,technology,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+NATR,consumer-defensive,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+NB,basic-materials,True,False,difference,"1,2,3,5","lag1, lag2, rolling_mean7, rolling_std21, momentum7, lag3, lag5",Ready for modeling
+NBIS,communication-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+NBN,financial-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns
+NFLX,communication-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+NMRK,real-estate,True,False,log,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+NNE,industrials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness
+NRIM,financial-services,True,False,log,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+NTES,communication-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+NVDA,technology,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+NWE,utilities,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+NWPX,basic-materials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+NXST,communication-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+NXT,technology,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High kurtosis
+NXXT,utilities,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness
+NYMT,real-estate,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+OPAL,utilities,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+OPEN,real-estate,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+OPRA,communication-services,True,False,difference,"1,2,3,5","lag1, lag2, rolling_mean7, rolling_std21, momentum7, lag3, lag5",Ready for modeling
+ORLY,consumer-cyclical,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+OSW,consumer-cyclical,True,True,none,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+PAA,energy,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+PAGP,energy,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+PAHC,healthcare,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+PATK,consumer-cyclical,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns
+PBPB,consumer-cyclical,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+PCH,real-estate,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+PECO,real-estate,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+PGEN,healthcare,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+PI,technology,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+POWL,industrials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns
+PPC,consumer-defensive,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+PPTA,basic-materials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+PSMT,consumer-defensive,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+PTGX,healthcare,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+PXS,energy,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness
+QSG,consumer-defensive,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+RCAT,industrials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+RCMT,industrials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns
+RDNT,healthcare,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+REAX,real-estate,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+REFI,real-estate,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+REG,real-estate,True,True,none,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns
+RGLD,basic-materials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+RIOT,financial-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High kurtosis
+RKLB,industrials,True,False,difference,"1,2,3,5","lag1, lag2, rolling_mean7, rolling_std21, momentum7, lag3, lag5",Non-normal returns
+RNW,utilities,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+ROAD,industrials,True,False,difference,"1,2,3,5","lag1, lag2, rolling_mean7, rolling_std21, momentum7, lag3, lag5",Non-normal returns
+RRR,consumer-cyclical,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+RYTM,healthcare,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+S&P500,Index,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+SATS,communication-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+SBRA,real-estate,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+SEVN,real-estate,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+SEZL,financial-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+SFM,consumer-defensive,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+SLM,financial-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+SLNG,energy,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+SMCI,technology,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+SMMT,healthcare,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+SNPS,technology,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+SSRM,basic-materials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+STGW,communication-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High kurtosis
+STLD,basic-materials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+STRL,industrials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+STRT,consumer-cyclical,True,True,none,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+SUNS,real-estate,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+SUUN,utilities,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns
+SYM,industrials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+TATT,industrials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness
+TBBK,financial-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High kurtosis
+TDUP,consumer-cyclical,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness
+TIGO,communication-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+TILE,consumer-cyclical,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+TLN,utilities,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+TMC,basic-materials,True,True,none,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+TMDX,healthcare,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness
+TMUS,communication-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns
+TRMD,energy,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+UFPI,basic-materials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness
+UFPT,healthcare,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+UNTY,financial-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+URBN,consumer-cyclical,True,False,difference,"1,2,3,5","lag1, lag2, rolling_mean7, rolling_std21, momentum7, lag3, lag5",Ready for modeling
+UROY,energy,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+USAU,basic-materials,True,False,difference,"1,2,3,5","lag1, lag2, rolling_mean7, rolling_std21, momentum7, lag3, lag5",Ready for modeling
+USEG,energy,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+UTHR,healthcare,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+VCTR,financial-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns
+VEON,communication-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+VITL,consumer-defensive,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+VOXR,basic-materials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+VRNA,healthcare,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns
+VRSN,technology,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+VSEC,industrials,True,False,log,"1,2,3,5","lag1, lag2, rolling_mean7, rolling_std21, momentum7, lag3, lag5",Non-normal returns
+WFRD,energy,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+WLDN,industrials,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+WULF,financial-services,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns; High skewness; High kurtosis
+XEL,utilities,True,True,none,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Ready for modeling
+ZS,technology,True,False,difference,"1,2","lag1, lag2, rolling_mean7, rolling_std21, momentum7",Non-normal returns

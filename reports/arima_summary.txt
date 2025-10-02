@@ -1,0 +1,21 @@
+
+ARIMA Modeling Pipeline Summary
+===============================
+Date: 2025-09-28 16:18:11
+
+Processing Results:
+- Total tickers processed: 6
+- Successful models: 6
+- Failed models: 0
+- Insufficient data: 0
+
+Performance Metrics (Successful Models Only):
+
+- Average RMSE: 5.9490
+- Average MAE: 5.1389
+- Average MAPE: 166.24%
+
+Top 3 Worst Performers (by RMSE):
+- S&P500: RMSE=28.5525, MAE=25.3082, MAPE=120.29%
+- GOOGL: RMSE=3.7198, MAE=2.7659, MAPE=189.86%
+- HOOD: RMSE=1.8668, MAE=1.4804, MAPE=133.00%

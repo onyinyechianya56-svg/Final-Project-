@@ -1,0 +1,24 @@
+filename,caption,interpretation
+fig_price_series_by_stock.png,Price series for all stocks grouped by sector,Shows diverse price movements across sectors with varying volatility patterns
+fig_rebased_sector_vs_sp500.png,Sector performance rebased to 100 at start date,Reveals relative performance differences between sectors over the analysis period
+fig_returns_hist_kde.png,Distribution of daily returns by sector with KDE overlay,Most sectors show approximately normal return distributions with varying volatility
+fig_cumulative_return.png,Cumulative returns by sector over time,Shows compounding effects and relative performance across sectors
+fig_rolling_volatility.png,Rolling 10-day and 21-day volatility by sector,Volatility clustering visible with periods of high and low market stress
+fig_returns_correlation_heatmap.png,Correlation matrix of daily returns with hierarchical clustering,Clear clustering patterns reveal sector-based correlations and potential diversification opportunities
+fig_returns_correlation_heatmap.png,Correlation matrix of daily returns with hierarchical clustering,Clear clustering patterns reveal sector-based correlations and potential diversification opportunities
+fig_boxplot_returns_by_sector.png,Box plots showing return distributions by sector,"Reveals sector-specific return characteristics, outliers, and relative volatility patterns"
+fig_acf_pacf_S&P500.png,Autocorrelation (ACF) and Partial Autocorrelation (PACF) for S&P500,Shows temporal dependencies in returns useful for time series modeling
+fig_acf_pacf_OPEN.png,Autocorrelation (ACF) and Partial Autocorrelation (PACF) for OPEN,Shows temporal dependencies in returns useful for time series modeling
+fig_acf_pacf_NVDA.png,Autocorrelation (ACF) and Partial Autocorrelation (PACF) for NVDA,Shows temporal dependencies in returns useful for time series modeling
+fig_acf_pacf_MARA.png,Autocorrelation (ACF) and Partial Autocorrelation (PACF) for MARA,Shows temporal dependencies in returns useful for time series modeling
+fig_acf_pacf_WULF.png,Autocorrelation (ACF) and Partial Autocorrelation (PACF) for WULF,Shows temporal dependencies in returns useful for time series modeling
+fig_acf_pacf_HOOD.png,Autocorrelation (ACF) and Partial Autocorrelation (PACF) for HOOD,Shows temporal dependencies in returns useful for time series modeling
+fig_acf_pacf_S&P500.png,Autocorrelation (ACF) and Partial Autocorrelation (PACF) for S&P500,Shows temporal dependencies in returns useful for time series modeling
+fig_acf_pacf_OPEN.png,Autocorrelation (ACF) and Partial Autocorrelation (PACF) for OPEN,Shows temporal dependencies in returns useful for time series modeling
+fig_acf_pacf_NVDA.png,Autocorrelation (ACF) and Partial Autocorrelation (PACF) for NVDA,Shows temporal dependencies in returns useful for time series modeling
+fig_acf_pacf_MARA.png,Autocorrelation (ACF) and Partial Autocorrelation (PACF) for MARA,Shows temporal dependencies in returns useful for time series modeling
+fig_acf_pacf_WULF.png,Autocorrelation (ACF) and Partial Autocorrelation (PACF) for WULF,Shows temporal dependencies in returns useful for time series modeling
+fig_acf_pacf_HOOD.png,Autocorrelation (ACF) and Partial Autocorrelation (PACF) for HOOD,Shows temporal dependencies in returns useful for time series modeling
+fig_stationarity_checks.png,Raw price series compared to first differences for stationarity,First differences typically show more stationary behavior than raw prices
+fig_max_drawdown.png,Maximum drawdown evolution by sector,"Shows periods of maximum loss from peak values, indicating risk characteristics"
+fig_outliers_detection.png,Extreme return events across all stocks,Highlights potential data anomalies or significant market events requiring investigation
